@@ -1,0 +1,87 @@
+const users = [
+  {
+    _id: "1",
+    username: "user1",
+    name: "User One",
+    password: "password1",
+    profilePicture: "https://example.com/profile1.jpg",
+    gender: "male",
+  },
+  {
+    _id: "2",
+    username: "user2",
+    name: "User Two",
+    password: "password2",
+    profilePicture: "https://example.com/profile2.jpg",
+    gender: "female",
+  },
+  {
+    _id: "3",
+    username: "user3",
+    name: "User Three",
+    password: "password3",
+    profilePicture: "https://example.com/profile3.jpg",
+    gender: "male",
+  },
+  {
+    _id: "4",
+    username: "user4",
+    name: "User Four",
+    password: "password4",
+    profilePicture: "https://example.com/profile4.jpg",
+    gender: "female",
+  },
+  {
+    _id: "5",
+    username: "user5",
+    name: "User Five",
+    password: "password5",
+    profilePicture: "https://example.com/profile5.jpg",
+    gender: "male",
+  },
+];
+
+const transactions = [
+  {
+    _id: "1",
+    userId: "1",
+    description: "Groceries",
+    paymentType: "card",
+    category: "expense",
+    amount: 50.5,
+    location: "Supermarket",
+    date: "2024-01-01",
+  },
+  {
+    _id: "2",
+    userId: "1",
+    description: "Salary",
+    paymentType: "card",
+    category: "saving",
+    amount: 2000,
+    location: "Company",
+    date: "2024-01-02",
+  },
+  {
+    _id: "3",
+    userId: "2",
+    description: "Dinner",
+    paymentType: "cash",
+    category: "expense",
+    amount: 30,
+    location: "Restaurant",
+    date: "2024-01-03",
+  },
+  {
+    _id: "4",
+    userId: "3",
+    description: "Stocks",
+    paymentType: "card",
+    category: "investment",
+    amount: 500,
+    location: null,
+    date: "2024-01-04",
+  },
+];
+
+export { users, transactions };
